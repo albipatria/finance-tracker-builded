@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Finance Tracker</title>
+    
+    <meta name="description" content="Track your income and expenses" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121418" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Dark mode follows the device (and changes with it), before the page is drawn.
+      (function () {
+        var m = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)')
+        var set = function () { document.documentElement.classList.toggle('dark', !!(m && m.matches)) }
+        set()
+        if (m) m.addEventListener ? m.addEventListener('change', set) : m.addListener(set)
+      })()
+    </script>
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Finance" />
+    
+    <link rel="manifest" href="/finance-tracker-builded/manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/finance-tracker-builded/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/finance-tracker-builded/icon-512.png" />
+    <link rel="apple-touch-icon" href="/finance-tracker-builded/icon-192.png" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/finance-tracker-builded/assets/index-DelZkO7Y.js"></script>
+  <link rel="stylesheet" crossorigin href="/finance-tracker-builded/assets/index-hNyz8zW9.css">
+</head>
+
+<body>
+    <div id="root"></div>
+</body>
+
+</html>
